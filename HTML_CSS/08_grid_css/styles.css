@@ -43,3 +43,8 @@ body {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
 }
+
+#ex1 {
+    display: grid;
+    grid-template-columns: 150px 1fr 2fr;
+}
