@@ -32,3 +32,14 @@ body {
 .four { background-color: yellow; }
 .five { background-color: violet; }
 .six { background-color: orange; }
+
+/* Partie A */
+#exemple_grid {
+    display: grid;
+}
+
+/* Partie B */
+#exemple_colonnes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
