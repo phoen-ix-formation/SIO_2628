@@ -15,7 +15,7 @@ services:
       - donnees_mariadb:/var/lib/mysql   # les données survivent au conteneur
       - ./initdb:/docker-entrypoint-initdb.d:ro
     ports:
-      - "127.0.0.1:3306:3306"            # accessible depuis ce poste uniquement
+      - "127.0.0.1:3385:3306"            # accessible depuis ce poste uniquement
     healthcheck:
       test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
       start_period: 20s
@@ -31,7 +31,7 @@ services:
       PMA_HOST: db                       # nom du service MariaDB sur le réseau interne
       UPLOAD_LIMIT: 64M
     ports:
-      - "127.0.0.1:8080:80"
+      - "127.0.0.1:8585:80"
     depends_on:
       db:
         condition: service_healthy
