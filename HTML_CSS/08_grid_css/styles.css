@@ -106,7 +106,7 @@ body {
 #ex6 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(4, 60px);
+    grid-template-rows: repeat(4, 50px);
     gap: 10px;
 }
 
@@ -136,3 +136,39 @@ body {
     grid-column: 1; /* ou 1/2 -*/
     grid-row: 4; /* ou 4/5 */
 }
+
+#ex7 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 60px);
+    gap: 10px;
+}
+
+#ex7 .one   { grid-column: 3;   grid-row: 4; }
+#ex7 .two   { grid-column: 2;   grid-row: 4; }
+#ex7 .three { grid-column: 2/4; grid-row: 1; }
+#ex7 .four  { grid-column: 1;   grid-row: 4; }
+#ex7 .five  { grid-column: 1/3; grid-row: 2; }
+#ex7 .six   { grid-column: 1;   grid-row: 1; }
+
+#ex8 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 60px 120px 60px;
+    gap: 10px;
+}
+
+#ex8 .one   { grid-column: 1/4;     grid-row: 1; }
+#ex8 .two   { grid-column: 3;       grid-row: 3 }
+#ex8 .three { grid-column: 1;       grid-row: 2; }
+#ex8 .four  { grid-column: 1;       grid-row: 3; }
+#ex8 .five  { grid-column: 2/4;     grid-row: 2; }
+#ex8 .six   { grid-column: 2;       grid-row: 3; }
+
+#ex9 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+#ex9 .one   { grid-column: 1/-1;    grid-row: 1 }
