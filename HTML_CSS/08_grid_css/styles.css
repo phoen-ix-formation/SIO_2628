@@ -340,3 +340,35 @@ body {
     grid-column: 1 / 3;
     grid-row: 1 / 3;
 }
+
+
+#ex17 header { background-color: #2c3e50;   grid-area: entete; }
+#ex17 nav { background-color: #2980b9;      grid-area: menu;    }
+#ex17 main { background-color: #7f8c8d;     grid-area: contenu; }
+#ex17 aside { background-color: #16a085;    grid-area: encadre; }
+#ex17 footer { background-color: #34495e;   grid-area: pied; }
+
+#ex17 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+
+    grid-template-areas: 
+        "entete"
+        "menu"
+        "contenu"
+        "encadre"
+        "pied";
+}
+
+@media screen and (min-width: 768px) {
+    #ex17 {
+        grid-template-columns: 150px 1fr 150px;
+        grid-template-rows: 60px 250px 50px;
+
+        grid-template-areas:
+            "entete entete entete"
+            "menu contenu encadre"
+            "pied pied pied"
+    }
+}
