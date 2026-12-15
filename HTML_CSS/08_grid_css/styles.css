@@ -194,3 +194,57 @@ body {
 #ex10_a { justify-items: start; }
 #ex10_b { align-items: end; }
 #ex10_c { place-items: center end }
+
+/* Partie F */
+#exemple_zones {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    grid-template-areas:
+        "image titre"
+        "image texte";
+
+    column-gap: 15px;
+    border: 1px solid #999;
+    padding: 10px;
+}
+
+#exemple_zones .photo {
+    grid-area: image;
+    background-color: #aad4f5;
+    height: 100px;
+}
+
+#exemple_zones h3 { grid-area: titre; margin: 0; }
+#exemple_zones p { grid-area: texte; margin: 5px 0 0; }
+
+.dashboard > div {
+    padding: 10px;
+    color: white;
+}
+
+.dashboard .entete { background-color: #2c3e50; }
+.dashboard .menu { background-color: #2980b9; }
+.dashboard .stats { background-color: #16a085; }
+.dashboard .graph { background-color: #8e44ad; }
+.dashboard .liste { background-color: #d35400; }
+.dashboard .pied { background-color: #7f8c8d; }
+
+#ex11 {
+    display: grid;
+    grid-template-columns: 150px 1fr 1fr;
+    grid-template-rows: 50px 100px 120px 40px;
+    gap: 10px;
+    grid-template-areas:
+        "entete entete entete"
+        "menu stats graph"
+        "menu liste liste"
+        ". pied pied"
+
+}
+
+.dashboard .entete { grid-area: entete; }
+.dashboard .menu   { grid-area: menu; }
+.dashboard .stats  { grid-area: stats; }
+.dashboard .graph  { grid-area: graph; }
+.dashboard .liste  { grid-area: liste; }
+.dashboard .pied   { grid-area: pied; }
