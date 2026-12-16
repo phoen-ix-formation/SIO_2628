@@ -1,5 +1,10 @@
+:root {
+    --rose-principal: #b914a5;
+    --texte-principal: #0e0e0e;
+}
+
 p {
-    color: red;
+    color: var(--rose-principal);
 }
 
 h1 {
@@ -7,7 +12,7 @@ h1 {
 }
 
 .citation {
-    color: yellow;
+    color: var(--rose-principal);
 }
 
 #main-citation {
